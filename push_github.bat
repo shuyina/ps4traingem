@@ -15,6 +15,7 @@ if not exist ".git" (
   git remote add origin https://github.com/shuyina/ps4traingem.git
 ) else (
   git remote set-url origin https://github.com/shuyina/ps4traingem.git
+  git branch -M main
 )
 
 git config core.autocrlf false
@@ -52,7 +53,7 @@ if errorlevel 1 (
   )
 )
 
-git ls-remote --heads origin main >nul 2>&1
+git ls-remote --heads origin main | findstr /i "refs/heads/main" >nul
 if not errorlevel 1 (
   git pull origin main --rebase --autostash
   if errorlevel 1 (
