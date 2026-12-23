@@ -1,0 +1,19 @@
+CACHE MANIFEST
+# v1.0.0
+
+CACHE:
+index.html
+main.css
+main.js
+bootstrap.min.css
+bootstrap.js
+jquery.min.js
+lazyload.min.js
+BigInteger.min.js
+loadingoverlay.min.js
+error.png
+main_loader.gif
+search-icon.png
+
+NETWORK:
+*

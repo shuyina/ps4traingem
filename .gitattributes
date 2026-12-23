@@ -1,0 +1,4 @@
+* text=auto
+*.shn binary
+*.mc4 binary
+*.bat text eol=crlf
