@@ -189,7 +189,7 @@ function CreateCard(trainer) {
     '<div class="trainer-card d-flex flex-wrap rounded m-1 bg-transparent" style="height:128px;" source="',
     trainer.url,
     '">',
-    '<div style="width:130px"><img class="coverholder m-1 rounded lazy" onerror="if (this.src !== \'./error.png\') this.src = \'./error.png\';" data-src="./',
+    '<div style="width:130px;display:none;" class="cover-wrap"><img class="coverholder m-1 rounded lazy" onload="this.parentElement.style.display=\'block\';" onerror="this.parentElement.style.display=\'none\';" data-src="./',
     trainer.title,
     '.jpg" style="width:118px;height:118px;"></div>',
     '<div class="GInfo m-1 text-white" style="width:220px">',

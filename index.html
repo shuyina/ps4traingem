@@ -149,7 +149,7 @@
         <div class="modal-body">
           <div class="d-flex flex-wrap rounded m-1 bg-darker" style="min-height:128px;">
             <div class="bg-black">
-              <img id="cover" class="coverholder m-1 rounded lazy" onerror="if (this.src !== 'error.png') this.src = 'error.png';" style="width:118px">
+              <img id="cover" class="coverholder m-1 rounded lazy" onload="this.parentElement.style.display='block';" onerror="this.parentElement.style.display='none';" style="width:118px">
             </div>
             <div class="GInfo bg-black">
               <h5><small id="game"></small></h5>
